@@ -11,6 +11,8 @@
 - Empirical study that used framework
 - No meta-analysis, editorials, or commentary. 
 
+Use this [spreadsheet](https://docs.google.com/spreadsheets/d/1UanxOv40WWeXkD_2Jp7vkpgZuXML1FPeu2OiwKZyVAI/edit#gid=0) instead
+
 --- 
 
 [Driver, Pressure, State, Impact, Response (DPSIR)](https://github.com/nniiicc/SES-MetaAnalysis/wiki/DPSIR)    
