@@ -8,7 +8,7 @@ Search string: `DPSIR OR "Driver-Pressure-State-Impact-Response" OR "Driver, Pre
 
 - Carr, E. R., P. M. Wingard, S. C. Yorty, M. C. Thompson, N. K. Jensen, and J. Roberson. 2007. Applying DPSIR to sustainable development. International Journal of Sustainable Development and World Ecology 14:543-555. http://dx.doi. org/10.1080/13504500709469753 [123] [PDF]()
 
-**Results of Search **
+**Results of Search**
 
 1. Borja, Á., Galparsoro, I., Solaun, O., Muxika, I., Tello, E. M., Uriarte, A., & Valencia, V. (2006). The European Water Framework Directive and the DPSIR, a methodological approach to assess the risk of failing to achieve good ecological status. Estuarine, Coastal and Shelf Science, 66(1), 84-96. [336] [PDF]()
 
