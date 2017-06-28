@@ -1,4 +1,5 @@
-Search string: `DPSIR OR "Driver-Pressure-State-Impact-Response" OR "Driver, Pressure, State, Impact, Response" `
+**Search string**      
+`DPSIR OR "Driver-Pressure-State-Impact-Response" OR "Driver, Pressure, State, Impact, Response" `
 
 **Key Publications**
 
